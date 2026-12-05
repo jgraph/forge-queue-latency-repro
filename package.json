@@ -1,0 +1,11 @@
+{
+  "name": "forge-queue-latency-repro",
+  "version": "1.0.0",
+  "description": "Measures how long Forge async events take to reach their consumer",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@forge/events": "^3.0.11",
+    "@forge/kvs": "^2.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+# Times the delivery of Forge async events (src/index.js). `forge register` puts the
+# app's own ID in app.id.
+modules:
+  webtrigger:
+    - key: latency-webtrigger
+      function: fn-trigger
+      response:
+        type: dynamic
+  scheduledTrigger:
+    - key: latency-hourly
+      function: fn-hourly
+      interval: hour
+  consumer:
+    - key: latency-900s-consumer
+      queue: latency-900s
+      function: fn-900s
+    - key: latency-55s-consumer
+      queue: latency-55s
+      function: fn-55s
+  function:
+    - key: fn-trigger
+      handler: index.trigger
+    - key: fn-hourly
+      handler: index.hourly
+    # The same handler twice: once with the longest timeout, once with the default
+    - key: fn-900s
+      handler: index.consume
+      timeoutSeconds: 900
+    - key: fn-55s
+      handler: index.consume
+app:
+  id: ari:cloud:ecosystem::app/17eed364-8848-4b30-b952-746b5e448d01
+  runtime:
+    name: nodejs24.x
+permissions:
+  scopes:
+    - storage:app
