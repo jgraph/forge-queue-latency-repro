@@ -1,0 +1,28 @@
+# Times Forge LLM calls (src/index.js), see ../README.md. `forge register` puts the
+# app's own ID in app.id.
+modules:
+  llm:
+    - key: llm-bench
+      model:
+        - claude
+  webtrigger:
+    - key: bench-trigger
+      function: start
+      response:
+        type: dynamic
+  consumer:
+    - key: bench-consumer
+      queue: llm-bench
+      function: bench
+  function:
+    - key: start
+      handler: index.start
+    - key: bench
+      handler: index.bench
+      timeoutSeconds: 900
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000

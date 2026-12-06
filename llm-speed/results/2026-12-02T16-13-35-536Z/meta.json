@@ -1,0 +1,11 @@
+{
+  "runId": "2026-12-02T16-13-35-536Z",
+  "rounds": 3,
+  "site": "a Confluence Cloud test site",
+  "maxTokens": 16000,
+  "via": {
+    "bedrock": "InvokeModel with a Bedrock API key",
+    "anthropic": "Anthropic API (TypeScript SDK, streamed)",
+    "forge": "Forge LLM from the llm-latency-test app on a Confluence Cloud test site"
+  }
+}

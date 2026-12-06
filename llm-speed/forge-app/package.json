@@ -1,0 +1,11 @@
+{
+  "name": "forge-llm-speed-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@forge/api": "^8.5.1",
+    "@forge/events": "^3.0.11",
+    "@forge/llm": "^1.1.0"
+  }
+}

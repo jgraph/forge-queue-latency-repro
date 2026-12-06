@@ -1,0 +1,9 @@
+{
+  "runId": "2026-12-02T07-19-56-808Z",
+  "rounds": 3,
+  "site": "a Confluence Cloud test site",
+  "maxTokens": 16000,
+  "via": {
+    "forge": "Forge LLM from the llm-latency-test app on a Confluence Cloud test site"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "llm-speed-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Speed of Forge LLM calls against our own Claude calls (Bedrock EU, Anthropic API) with the same models",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}

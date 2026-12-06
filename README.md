@@ -121,3 +121,10 @@ before the work starts.
   to within milliseconds, far below the delays measured.
 - Samples and summaries are kept in Forge storage for 7 days.
 - The hourly run (`latency-hourly`) pushes 8 events, about 200 short invocations a day.
+
+## Also in this repository: Forge LLM call speed
+
+[`llm-speed/`](llm-speed/) compares the speed of Forge LLM calls with the same Claude
+models on Amazon Bedrock and the Anthropic API. Forge LLM writes as fast as both and adds
+about 0.4 s per call, so the waiting before a consumer starts, measured above, is the larger
+delay.
